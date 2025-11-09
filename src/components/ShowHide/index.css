@@ -1,0 +1,53 @@
+/* Write your CSS here */
+.bg {
+  display: flex;
+  /* flex-direction: column; */
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(to right, #fa7257, #fc63a7);
+  font-family: 'Roboto';
+  height: 100vh;
+}
+.sub-container {
+  margin-bottom: 50px;
+}
+.heading {
+  color: #ffffff;
+  font-size: 35px;
+}
+.button {
+  height: 38px;
+  width: 180px;
+  border: 0px;
+  border-radius: 10px;
+  color: #dd1264;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+.output {
+  background-color: #ffffff;
+  height: 100px;
+  width: 250px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+p {
+  font-size: 20px;
+  font-weight: bold;
+}
+@media screen and (min-width:768px){
+  .subs-container{
+    display: flex;
+    justify-content: space-between;
+    width: 550px;
+  }
+  .sub-container{
+    height: 300px;
+    width: 550px;
+  }
+
+}
